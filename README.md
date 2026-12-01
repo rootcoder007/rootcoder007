@@ -81,7 +81,7 @@ scoop bucket add crimlab https://github.com/rootcoder007/scoop-crimlab          
 scoop install crimlab/crimlab
 ```
 
-Java (Maven Central): `io.github.rootcoder007:crimlab`. Debian, Ubuntu and openSUSE: the [openSUSE Build Service repositories](https://build.opensuse.org/package/show/home:rootcoder007/crimlab) (commands on [crimlab.dev](https://crimlab.dev/)).
+Java (Maven Central): `io.github.rootcoder007:crimlab`. Debian, Ubuntu and openSUSE: the [openSUSE Build Service repositories](https://build.opensuse.org/package/show/home:rootcoder007/crimlab) (commands on website).
 
 ---
 

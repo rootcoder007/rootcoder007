@@ -60,7 +60,7 @@ Java (Maven Central): `io.github.rootcoder007:noqtis`. Debian, Ubuntu and openSU
 
 </div>
 
-**[CRIMLAB](https://github.com/rootcoder007/crimlab)**: a statistical toolkit for courts, corrections, policing, forensics and sociolegal research. One compiled C++ core gives the same checked answer in R, Python, the command line, Go, Rust, Java and JavaScript. Docs: [crimlab.dev](https://crimlab.dev/). Open data: [data.crimlab.dev](https://data.crimlab.dev/).
+**[CRIMLAB](https://github.com/rootcoder007/crimlab)**: a statistical toolkit for courts, corrections, policing, forensics and sociolegal research. One compiled C++ core gives the same checked answer in R, Python, the command line, Go, Rust, Java and JavaScript. Site: [crimlab.dev](https://crimlab.dev/). Open data: [data.crimlab.dev](https://data.crimlab.dev/).
 
 ```bash
 Rscript -e 'install.packages("crimlab",

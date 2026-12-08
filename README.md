@@ -3,7 +3,7 @@
 
 [![NOQTIS release](https://img.shields.io/github/v/release/rootcoder007/noqtis?style=for-the-badge&label=NOQTIS&color=2ea44f)](https://github.com/rootcoder007/noqtis/releases/latest)
 [![Documentation](https://img.shields.io/badge/NOQTIS-Documentation-1a1a4e?style=for-the-badge)](https://rootcoder007.github.io/noqtis/)
-[![Licence: GPL-2.0-or-later](https://img.shields.io/badge/Licence-GPL--2.0--or--later-0b7285?style=for-the-badge)](https://github.com/rootcoder007/noqtis/blob/main/LICENSE)
+[![Licence: MIT OR Apache-2.0](https://img.shields.io/badge/Licence-MIT%20OR%20Apache--2.0-0b7285?style=for-the-badge)](https://github.com/rootcoder007/noqtis#licence)
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16049/badge)](https://www.bestpractices.dev/projects/16049)
 [![PyPI](https://img.shields.io/pypi/v/noqtis?label=PyPI&color=3775a9)](https://pypi.org/project/noqtis/)

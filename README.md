@@ -88,7 +88,7 @@ Java (Maven Central): `io.github.rootcoder007:crimlab`. Debian, Ubuntu and openS
 <div align="center">
 
 [![PACWIZ](https://img.shields.io/badge/PACWIZ-pacwiz.crimlab.dev-2ea44f?style=for-the-badge)](https://pacwiz.crimlab.dev/)
-[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-0b7285?style=for-the-badge)](https://github.com/rootcoder007/pacwiz/blob/main/LICENSE)
+[![Licence: BSD-3-Clause OR Apache-2.0](https://img.shields.io/badge/Licence-BSD--3--Clause%20OR%20Apache--2.0-0b7285?style=for-the-badge)](https://github.com/rootcoder007/pacwiz#licence)
 [![Documentation](https://img.shields.io/badge/PACWIZ-Documentation-1a1a4e?style=for-the-badge)](https://pacwiz.crimlab.dev/)
 
 </div>

@@ -91,6 +91,8 @@ Java (Maven Central): `io.github.rootcoder007:crimlab`. Debian, Ubuntu and openS
 [![Licence: Apache-2.0 OR BSD-3-Clause OR MIT](https://img.shields.io/badge/Licence-Apache--2.0%20OR%20BSD--3--Clause%20OR%20MIT-0b7285?style=for-the-badge)](https://github.com/rootcoder007/pacwiz#licence)
 [![Documentation](https://img.shields.io/badge/PACWIZ-Documentation-1a1a4e?style=for-the-badge)](https://pacwiz.crimlab.dev/)
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17879/badge)](https://www.bestpractices.dev/projects/17879)
+
 </div>
 
 **[PACWIZ](https://github.com/rootcoder007/pacwiz)**: an AI package manager and research agent. It installs and updates packages across R, Python, npm, Rust and the system managers, runs the code a model writes in a sandbox (Landlock, Seatbelt, AppContainer), and records every step of an analysis so it can be replayed or exported as a reproducible environment. Clients for R, Python, TypeScript, Go, Java, C++ and Rust. Website: [pacwiz.crimlab.dev](https://pacwiz.crimlab.dev/).

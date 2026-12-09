@@ -3,7 +3,7 @@
 
 [![NOQTIS release](https://img.shields.io/github/v/release/rootcoder007/noqtis?style=for-the-badge&label=NOQTIS&color=2ea44f)](https://github.com/rootcoder007/noqtis/releases/latest)
 [![Documentation](https://img.shields.io/badge/NOQTIS-Documentation-1a1a4e?style=for-the-badge)](https://rootcoder007.github.io/noqtis/)
-[![Licence: MIT OR Apache-2.0](https://img.shields.io/badge/Licence-MIT%20OR%20Apache--2.0-0b7285?style=for-the-badge)](https://github.com/rootcoder007/noqtis#licence)
+[![Licence: MIT OR Apache-2.0 WITH LLVM-exception](https://img.shields.io/badge/Licence-MIT%20OR%20Apache--2.0%20WITH%20LLVM--exception-0b7285?style=for-the-badge)](https://github.com/rootcoder007/noqtis#licence)
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16049/badge)](https://www.bestpractices.dev/projects/16049)
 [![PyPI](https://img.shields.io/pypi/v/noqtis?label=PyPI&color=3775a9)](https://pypi.org/project/noqtis/)
@@ -82,6 +82,26 @@ scoop install crimlab/crimlab
 ```
 
 Java (Maven Central): `io.github.rootcoder007:crimlab`. Debian, Ubuntu and openSUSE: the [openSUSE Build Service repositories](https://build.opensuse.org/package/show/home:rootcoder007/crimlab) (commands on crimlab website).
+
+---
+
+<div align="center">
+
+[![PACWIZ](https://img.shields.io/badge/PACWIZ-pacwiz.crimlab.dev-2ea44f?style=for-the-badge)](https://pacwiz.crimlab.dev/)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-0b7285?style=for-the-badge)](https://github.com/rootcoder007/pacwiz/blob/main/LICENSE)
+[![Documentation](https://img.shields.io/badge/PACWIZ-Documentation-1a1a4e?style=for-the-badge)](https://pacwiz.crimlab.dev/)
+
+</div>
+
+**[PACWIZ](https://github.com/rootcoder007/pacwiz)**: an AI package manager and research agent. It installs and updates packages across R, Python, npm, Rust and the system managers, runs the code a model writes in a sandbox (Landlock, Seatbelt, AppContainer), and records every step of an analysis so it can be replayed or exported as a reproducible environment. Clients for R, Python, TypeScript, Go, Java, C++ and Rust. Website: [pacwiz.crimlab.dev](https://pacwiz.crimlab.dev/).
+
+```bash
+curl -fsSL https://pacwiz.crimlab.dev/install.sh | sh                 # macOS/Linux
+```
+
+```powershell
+irm https://pacwiz.crimlab.dev/install.ps1 | iex                       # Windows
+```
 
 ---
 

@@ -3,7 +3,7 @@
 
 [![NOQTIS release](https://img.shields.io/github/v/release/rootcoder007/noqtis?style=for-the-badge&label=NOQTIS&color=2ea44f)](https://github.com/rootcoder007/noqtis/releases/latest)
 [![Documentation](https://img.shields.io/badge/NOQTIS-Documentation-1a1a4e?style=for-the-badge)](https://rootcoder007.github.io/noqtis/)
-[![Licence: MIT OR Apache-2.0 WITH LLVM-exception](https://img.shields.io/badge/Licence-MIT%20OR%20Apache--2.0%20WITH%20LLVM--exception-0b7285?style=for-the-badge)](https://github.com/rootcoder007/noqtis#licence)
+[![Licence: GPL-2.0-or-later](https://img.shields.io/badge/Licence-GPL--2.0--or--later-0b7285?style=for-the-badge)](https://github.com/rootcoder007/noqtis#licence)
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16049/badge)](https://www.bestpractices.dev/projects/16049)
 [![PyPI](https://img.shields.io/pypi/v/noqtis?label=PyPI&color=3775a9)](https://pypi.org/project/noqtis/)
@@ -82,6 +82,28 @@ scoop install crimlab/crimlab
 ```
 
 Java (Maven Central): `io.github.rootcoder007:crimlab`. Debian, Ubuntu and openSUSE: the [openSUSE Build Service repositories](https://build.opensuse.org/package/show/home:rootcoder007/crimlab) (commands on crimlab website).
+
+---
+
+<div align="center">
+
+[![pacwiz](https://img.shields.io/badge/PACWIZ-pacwiz.crimlab.dev-1a1a4e?style=for-the-badge)](https://pacwiz.crimlab.dev/)
+[![rcanary](https://img.shields.io/badge/RCANARY-documentation-1a1a4e?style=for-the-badge)](https://rootcoder007.github.io/rcanary/)
+[![Licence: GPL-3.0-or-later](https://img.shields.io/badge/Licence-GPL--3.0--or--later-0b7285?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0)
+
+</div>
+
+**[pacwiz](https://github.com/rootcoder007/pacwiz)**: a package manager for R, Python, Node, Rust, Go, Ruby and Java, and a research agent that answers questions by running the code in a sandbox. In development, not yet released:
+
+```bash
+curl -fsSL https://pacwiz.crimlab.dev/install.sh | sh
+```
+
+**[rcanary](https://github.com/rootcoder007/rcanary)**: a security scanner for R packages and their C, C++ and other sources, which follows untrusted input to the calls that would misuse it and reports SARIF for code scanning. Not yet on CRAN; [what it finds and misses](https://github.com/rootcoder007/rcanary/blob/main/docs/precision.md).
+
+```r
+remotes::install_github("rootcoder007/rcanary")
+```
 
 ---
 

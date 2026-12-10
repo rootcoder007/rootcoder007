@@ -87,28 +87,6 @@ Java (Maven Central): `io.github.rootcoder007:crimlab`. Debian, Ubuntu and openS
 
 <div align="center">
 
-[![PACWIZ](https://img.shields.io/badge/PACWIZ-pacwiz.crimlab.dev-2ea44f?style=for-the-badge)](https://pacwiz.crimlab.dev/)
-[![Licence: Apache-2.0 OR BSD-3-Clause OR MIT](https://img.shields.io/badge/Licence-Apache--2.0%20OR%20BSD--3--Clause%20OR%20MIT-0b7285?style=for-the-badge)](https://github.com/rootcoder007/pacwiz#licence)
-[![Documentation](https://img.shields.io/badge/PACWIZ-Documentation-1a1a4e?style=for-the-badge)](https://pacwiz.crimlab.dev/)
-
-[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17879/badge)](https://www.bestpractices.dev/projects/17879)
-
-</div>
-
-**[PACWIZ](https://github.com/rootcoder007/pacwiz)**: an AI package manager and research agent. It installs and updates packages across R, Python, npm, Rust and the system managers, runs the code a model writes in a sandbox (Landlock, Seatbelt, AppContainer), and records every step of an analysis so it can be replayed or exported as a reproducible environment. Clients for R, Python, TypeScript, Go, Java, C++ and Rust. Website: [pacwiz.crimlab.dev](https://pacwiz.crimlab.dev/).
-
-```bash
-curl -fsSL https://pacwiz.crimlab.dev/install.sh | sh                 # macOS/Linux
-```
-
-```powershell
-irm https://pacwiz.crimlab.dev/install.ps1 | iex                       # Windows
-```
-
----
-
-<div align="center">
-
 [![PyPI](https://img.shields.io/pypi/v/morie?style=for-the-badge&label=PyPI%20morie&color=3776AB&logo=pypi&logoColor=white)](https://pypi.org/project/morie/)
 [![CRAN](https://img.shields.io/cran/v/rmoriebricklayer?style=for-the-badge&label=CRAN%20rmoriebricklayer&color=276DC3&logo=r&logoColor=white)](https://cran.r-project.org/package=rmoriebricklayer)
 [![r-universe](https://img.shields.io/badge/r--universe-rmorie-0f3460?style=for-the-badge&logo=r&logoColor=white)](https://rootcoder007.r-universe.dev/rmorie)

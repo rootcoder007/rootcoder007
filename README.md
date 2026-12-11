@@ -129,34 +129,38 @@ brew tap rootcoder007/morie && \
 # - uses: rootcoder007/rmbl-action@v1                                 # GitHub Actions: check data capsules in CI
 ```
 
-Debian 13 or newer and Ubuntu 24.04 or newer, from the signed [apt.rmorie.com](https://apt.rmorie.com/) repository:
+Debian 13 or newer and Ubuntu 24.04 or newer, from the signed [apt.rmorie.com](https://apt.rmorie.com/) repository. It is signed with post-quantum keys, which apt checks through [noqtis](https://noqtis.dev):
 
 ```bash
+sudo apt update && sudo apt install ca-certificates curl gpgv openssh-client
+curl -fsSL https://github.com/rootcoder007/noqtis/releases/latest/download/install.sh \
+  | sudo sh -s -- --prefix /usr/local
+sudo noqtis apt hook install
 sudo install -d -m 0755 /etc/apt/keyrings
-curl -fsSL https://apt.rmorie.com/key.gpg \
-  | sudo gpg --dearmor -o /etc/apt/keyrings/rootcoder007.gpg
-echo "deb [signed-by=/etc/apt/keyrings/rootcoder007.gpg] https://apt.rmorie.com/apt stable main" \
+sudo curl -fsSL https://apt.rmorie.com/repo.asc -o /etc/apt/keyrings/rootcoder007.asc
+echo "deb [signed-by=/etc/apt/keyrings/rootcoder007.asc] https://apt.rmorie.com/apt stable main" \
   | sudo tee /etc/apt/sources.list.d/morie.list
 sudo apt update
 sudo apt install morie rmorie rmoriedata rmoriebricklayer
 ```
 
-Fedora 41+ (dnf5), from the same repository:
+Fedora 43+ and Rocky Linux 10, from the same repository:
 
 ```bash
-sudo dnf config-manager addrepo --from-repofile=https://apt.rmorie.com/rpm/morie.repo
+# Fedora 43+ (43 and 44 refuse the second key; that is expected)
+sudo rpm --import https://apt.rmorie.com/repo.asc
+sudo curl -fsSL https://apt.rmorie.com/rpm/morie.repo -o /etc/yum.repos.d/morie.repo
+sudo dnf install morie rmorie rmoriedata rmoriebricklayer
+
+# Rocky Linux 10
+sudo dnf install epel-release
+sudo dnf config-manager --set-enabled crb
+sudo rpm --import https://apt.rmorie.com/repo.asc
+sudo curl -fsSL https://apt.rmorie.com/rpm/morie.repo -o /etc/yum.repos.d/morie.repo
 sudo dnf install morie rmorie rmoriedata rmoriebricklayer
 ```
 
-Rocky Linux 8, 9 and 10 (R comes from EPEL, which needs CRB):
-
-```bash
-sudo dnf install epel-release
-sudo dnf config-manager --set-enabled crb          # on 8: --set-enabled powertools
-sudo curl -fsSL https://apt.rmorie.com/rpm/morie.repo -o /etc/yum.repos.d/morie.repo
-sudo dnf install rmorie rmoriedata rmoriebricklayer
-sudo dnf install morie                             # Rocky Linux 10 only
-```
+Rocky Linux 8 and 9 check the signatures with a plug-in of dnf; the steps are on [apt.rmorie.com](https://apt.rmorie.com/#setup).
 
 Older systems ship a Python or R too old for some of these. On Debian 12 and
 Ubuntu 22.04, [uv](https://docs.astral.sh/uv/) installs morie with a Python of

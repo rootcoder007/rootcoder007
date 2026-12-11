@@ -88,7 +88,7 @@ Java (Maven Central): `io.github.rootcoder007:crimlab`. Debian, Ubuntu and openS
 <div align="center">
 
 [![pacwiz](https://img.shields.io/badge/PACWIZ-pacwiz.crimlab.dev-1a1a4e?style=for-the-badge)](https://pacwiz.crimlab.dev/)
-[![rcanary](https://img.shields.io/badge/RCANARY-documentation-1a1a4e?style=for-the-badge)](https://rootcoder007.github.io/rcanary/)
+[![rkanary](https://img.shields.io/badge/RKANARY-documentation-1a1a4e?style=for-the-badge)](https://rootcoder007.github.io/rkanary/)
 [![Licence: GPL-3.0-or-later](https://img.shields.io/badge/Licence-GPL--3.0--or--later-0b7285?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0)
 
 </div>
@@ -103,10 +103,10 @@ curl -fsSL https://pacwiz.crimlab.dev/install.sh | sh                 # macOS/Li
 irm https://pacwiz.crimlab.dev/install.ps1 | iex                       # Windows
 ```
 
-**[rcanary](https://github.com/rootcoder007/rcanary)**: a security scanner for R packages and their C, C++ and other sources, which follows untrusted input to the calls that would misuse it and reports SARIF for code scanning. Not yet on CRAN; [what it finds and misses](https://github.com/rootcoder007/rcanary/blob/main/docs/precision.md).
+**[rkanary](https://github.com/rootcoder007/rkanary)**: a security scanner for R packages and their C, C++ and other sources, which follows untrusted input to the calls that would misuse it and reports SARIF for code scanning. Not yet on CRAN; [what it finds and misses](https://github.com/rootcoder007/rkanary/blob/main/docs/precision.md).
 
 ```r
-remotes::install_github("rootcoder007/rcanary")
+remotes::install_github("rootcoder007/rkanary")
 ```
 
 ---

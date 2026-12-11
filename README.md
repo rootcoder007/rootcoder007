@@ -93,10 +93,14 @@ Java (Maven Central): `io.github.rootcoder007:crimlab`. Debian, Ubuntu and openS
 
 </div>
 
-**[pacwiz](https://github.com/rootcoder007/pacwiz)**: a package manager for R, Python, Node, Rust, Go, Ruby and Java, and a research agent that answers questions by running the code in a sandbox. In development, not yet released:
+**[pacwiz](https://github.com/rootcoder007/pacwiz)**: a package manager for R, Python, Node, Rust, Go, Ruby and Java, and a research agent that answers questions by running the code in a sandbox. Website: [pacwiz.crimlab.dev](https://pacwiz.crimlab.dev/). In development, not yet released:
 
 ```bash
-curl -fsSL https://pacwiz.crimlab.dev/install.sh | sh
+curl -fsSL https://pacwiz.crimlab.dev/install.sh | sh                 # macOS/Linux
+```
+
+```powershell
+irm https://pacwiz.crimlab.dev/install.ps1 | iex                       # Windows
 ```
 
 **[rcanary](https://github.com/rootcoder007/rcanary)**: a security scanner for R packages and their C, C++ and other sources, which follows untrusted input to the calls that would misuse it and reports SARIF for code scanning. Not yet on CRAN; [what it finds and misses](https://github.com/rootcoder007/rcanary/blob/main/docs/precision.md).
